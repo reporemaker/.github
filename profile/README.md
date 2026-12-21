@@ -7,6 +7,8 @@
   </a>
 </p>
 
+I start from what I need myself and make what I am curious about. The finished and the half-finished are both here.
+
 ---
 
 ### Projects
@@ -21,19 +23,18 @@
 
 <!-- seyir:en -->
 - **2026-10-28** · RE*start · RE*start 1.3.0 is out: backups are now protected by a password (AES-256), and you choose what goes into them and what gets restored.
-- **2026-10-26** · RE*start · RE*start 1.2.0 is out: notes and to-dos on the home screen, one swipe per direction, and a circle, square or triangle drawn on the home screen.
+- **2026-10-26** · RE*start · RE*start 1.2.0 is out: notes and to-dos on the home screen, one action per swipe direction, and a drawn circle, square or triangle starts an action.
 - **2026-10-25** · LifeLine · LifeLine 1.0.5 is out: it now reads the lock files of Android and Gradle projects, and a self-test with 21 checks keeps the fixes from breaking.
-- **2026-10-25** · RE*start · RE*start launcher is out for Android with its new interface.
+- **2026-10-25** · RE*start · RE*start is out for Android with its new interface.
 - **2026-10-24** · LifeLine · LifeLine released: a Claude Code skill that maps everything a project depends on from the outside and keeps watching the code copied into it.
 
-[Full logbook →](https://remaker.ch/en/#log)
+[Full logbook →](https://remaker.ch/en/log/)
 <!-- /seyir:en -->
 
 ---
 
 [About RE\*maker](https://github.com/reporemaker/.github/blob/main/profile/readmefull.md)<br>
-[House rules](https://github.com/reporemaker/.github/blob/main/CODE_OF_CONDUCT.md#house-rules)<br>
 [Contributing](https://github.com/reporemaker/.github/blob/main/CONTRIBUTING.md#english)<br>
 [Security](https://github.com/reporemaker/.github/blob/main/SECURITY.md)<br>
-[Join the collective](https://remaker.ch/en/#join)<br>
+[Contact](https://remaker.ch/en/about/#contact)<br>
 [remaker.ch](https://remaker.ch)

@@ -15,115 +15,58 @@
 
 ## Deutsch
 
-**Open-Source-Hardware und -Code, vom ersten Prototyp zum funktionierenden Produkt. Eine Maker-Community aus Zürich.**
+**Arbeiten von Emek Ulas, Zürich.**
 
-Wir sind neugierig, probieren aus, finden Fehler und reparieren sie, bauen und dokumentieren alles offen. Schaltpläne, Firmware, Gerber-Dateien, Stücklisten: alles hier.
+Ich gehe von dem aus, was ich selbst brauche, und baue, was mich neugierig macht. Fertiges und Halbfertiges liegt hier. Was ich veröffentliche, liegt hier mit seinen Quellen.
 
 ### Logbuch
 
-[Ganzes Logbuch →](https://remaker.ch/de/#log)
+[Ganzes Logbuch →](https://remaker.ch/de/log/)
 
-### Mitmachen
+### Beitragen
 
-Beitragen auf GitHub steht allen offen: einen Fehler melden, eine Korrektur oder eine neue Idee schicken ist für uns sehr wertvoll. Ein Beitrag allein macht dich aber nicht zum Mitglied des Kollektivs. Mitglied sein heisst, gemeinsam zu arbeiten und die Hausordnung mitzutragen.
-
-Wenn du dem Kollektiv beitreten willst:
-
-1. **Schreiben.** [Formular ausfüllen](https://remaker.ch/de/#join) oder Mail: Was kannst du, woran arbeitest du, Link falls vorhanden.
-2. **Die Arbeiten anschauen.** Wer woran arbeitet, was wir machen, was wir planen: [zu den Projekten](https://remaker.ch/de/projects/).
-3. **Mitbauen.** Du bekommst eine Karteikarte auf der Website und ein Projekt, an dem du mitziehst.
-
-Kein Abschluss nötig, aber ein Fachgebiet, in dem du etwas zeigen kannst: eine Platine, ein Programm, eine Reparatur, ein Spiel oder eine Idee.
-
-Für Code- oder Dokumentationsbeiträge: Issue eröffnen, Pull Request schicken. Wie das geht, steht in [CONTRIBUTING](https://github.com/reporemaker/.github/blob/main/CONTRIBUTING.md#deutsch).
-
-### Hausordnung
-
-Sechs Sätze. Wer sie nicht mitträgt, kommt nicht rein.
-
-**§1 Antifaschistisch.** **§2 Antirassistisch.** **§3 Antisexistisch.** **§4 Respekt.** **§5 Offenheit.** **§6 Verbindlichkeit.**
-
-Vollständig: [Hausordnung](https://github.com/reporemaker/.github/blob/main/CODE_OF_CONDUCT.md#hausordnung)
+Einen Fehler melden, eine Korrektur oder eine Idee schicken: Das steht allen offen und hilft mir sehr. Wie es geht, steht in [CONTRIBUTING](https://github.com/reporemaker/.github/blob/main/CONTRIBUTING.md#deutsch). Für alles andere: [hallo@remaker.ch](mailto:hallo@remaker.ch).
 
 ### Lizenz
 
-Alles, was wir selbst entwickeln, ist offen. Unsere Voreinstellung ist Hardware **CERN-OHL-S-2.0** und Software **GPL-3.0**. Wo der Zweck eines Projekts es verlangt, nutzt es eine andere offene Lizenz; es gilt immer die LICENSE-Datei des jeweiligen Repositories (ChessRun: AGPL-3.0, LifeLine: MIT).
-Kundenarbeit gehört den Kundinnen und Kunden; sie entscheiden über die Lizenz.
+Meine Voreinstellung ist **CERN-OHL-S-2.0** für Hardware und **GPL-3.0** für Software. Wo der Zweck einer Arbeit es verlangt, wähle ich eine andere offene Lizenz; es gilt immer die LICENSE-Datei des jeweiligen Repositorys (ChessRun: AGPL-3.0, LifeLine: MIT).
 
 ---
 
 ## English
 
-**Open source hardware and code, from first prototype to working product. A maker community from Zürich.**
+**Work by Emek Ulas, Zurich.**
 
-We are curious, we experiment, we find faults and repair them, we build, and we document everything openly. Schematics, firmware, Gerber files, bills of materials: all here.
+I start from what I need myself and make what I am curious about. The finished and the half-finished are both here. What I publish is here, with its sources.
 
 ### Logbook
 
-[Full logbook →](https://remaker.ch/en/#log)
+[Full logbook →](https://remaker.ch/en/log/)
 
-### Join
+### Contributing
 
-Contributing on GitHub is open to everyone: reporting a bug, sending a fix or a new idea is very valuable to us. A contribution alone does not make you a member of the collective, though. Being a member means working together and standing behind the house rules.
-
-If you want to join the collective:
-
-1. **Write.** [Fill in the form](https://remaker.ch/en/#join) or send a mail: what you can do, what you are working on, a link if you have one.
-2. **Look at the work.** Who is working on what, what we do, what we plan: [see the projects](https://remaker.ch/en/projects/).
-3. **Build along.** You get an index card on the website and a project to pull on.
-
-No degree needed, but a field where you can show something: a board, a program, a repair, a game or an idea.
-
-For code or documentation contributions: open an issue, send a pull request. How it works is in [CONTRIBUTING](https://github.com/reporemaker/.github/blob/main/CONTRIBUTING.md#english).
-
-### House rules
-
-Six sentences. Whoever does not stand behind them stays out.
-
-**§1 Anti-fascist.** **§2 Anti-racist.** **§3 Anti-sexist.** **§4 Respect.** **§5 Openness.** **§6 Reliability.**
-
-In full: [House rules](https://github.com/reporemaker/.github/blob/main/CODE_OF_CONDUCT.md#house-rules)
+Reporting a bug, sending a fix or an idea is open to everyone and helps me a lot. How it works is in [CONTRIBUTING](https://github.com/reporemaker/.github/blob/main/CONTRIBUTING.md#english). For anything else: [hallo@remaker.ch](mailto:hallo@remaker.ch).
 
 ### Licence
 
-Everything we develop ourselves is open. Our default is hardware **CERN-OHL-S-2.0** and software **GPL-3.0**. Where a project's purpose calls for it, it uses another open licence; what applies is always the LICENSE file of that repository (ChessRun: AGPL-3.0, LifeLine: MIT).
-Client work belongs to the client, who decides the licence.
+My default is **CERN-OHL-S-2.0** for hardware and **GPL-3.0** for software. Where the purpose of a piece of work calls for it, I choose another open licence; what applies is always the LICENSE file of that repository (ChessRun: AGPL-3.0, LifeLine: MIT).
 
 ---
 
 ## Türkçe
 
-**Açık kaynak donanım ve kod, ilk prototipten çalışan ürüne. Zürih'ten bir maker topluluğu.**
+**Emek Ulas’ın çalışmaları, Zürih.**
 
-Merak ediyoruz, deniyoruz, sorun bulup tamir ediyoruz, üretiyoruz ve yaptığımız her şeyi açıkça belgeliyoruz. Şema, firmware, Gerber dosyaları, malzeme listesi: hepsi burada.
+Kendi ihtiyaçlarımdan yola çıkarak merak ettiğim şeyleri yapıyorum. Bitenler de yarım kalanlar da burada. Yayımladığım işler kaynaklarıyla burada.
 
 ### Seyir defteri
 
-[Seyir defterinin tamamı →](https://remaker.ch/tr/#log)
+[Seyir defterinin tamamı →](https://remaker.ch/tr/log/)
 
-### Katılmak
+### Katkı
 
-GitHub'da RE*maker'a katkı vermek herkese açık: bir hata bildirmek, bir düzeltme ya da yeni bir fikir göndermek bizim için çok değerli. Ama katkı tek başına seni kolektifin üyesi yapmaz. Üye olmak, birlikte çalışmayı ve ev kurallarını üstlenmeyi gerektirir.
-
-Kolektife katılmak istersen:
-
-1. **Yaz.** [Formu doldur](https://remaker.ch/tr/#join) ya da e-posta at: ne yapabiliyorsun, ne üzerinde çalışıyorsun, varsa bir bağlantı.
-2. **Çalışmaları incele.** Kim neyle uğraşıyor, neler yapıyoruz, neler planlıyoruz: [projelere bak](https://remaker.ch/tr/projects/).
-3. **Birlikte yap.** Sitede bir fiş kartın ve omuz verdiğin bir projen olur.
-
-Diploma gerekmez, ama bir şey gösterebileceğin bir alan gerekir: bir kart, bir program, bir tamir, bir oyun ya da bir fikir.
-
-Kod ya da belge katkısı için: issue aç, pull request gönder. Nasıl yapılacağı [CONTRIBUTING](https://github.com/reporemaker/.github/blob/main/CONTRIBUTING.md#türkçe) dosyasında.
-
-### Ev kuralları
-
-Altı cümle. Arkasında durmayan içeri giremez.
-
-**§1 Antifaşist.** **§2 Antirasist.** **§3 Antiseksist.** **§4 Saygı.** **§5 Açıklık.** **§6 Bağlayıcılık.**
-
-Tamamı: [Ev kuralları](https://github.com/reporemaker/.github/blob/main/CODE_OF_CONDUCT.md#ev-kuralları)
+Bir hata bildirmek, bir düzeltme ya da fikir göndermek herkese açık ve bana çok yardımcı olur. Nasıl yapılacağı [CONTRIBUTING](https://github.com/reporemaker/.github/blob/main/CONTRIBUTING.md#türkçe) dosyasında. Başka her şey için: [hallo@remaker.ch](mailto:hallo@remaker.ch).
 
 ### Lisans
 
-Kendi ürettiğimiz her şey açık. Varsayılan tercihimiz donanımda **CERN-OHL-S-2.0**, yazılımda **GPL-3.0**. Bir projenin amacı gerektirdiğinde başka bir açık lisans kullanılır; her depoda geçerli olan o deponun LICENSE dosyasıdır (ChessRun: AGPL-3.0, LifeLine: MIT).
-Müşteri için yaptığımız iş müşteriye aittir; lisansına o karar verir.
+Genel tercihim donanımda **CERN-OHL-S-2.0**, yazılımda **GPL-3.0**. Bir işin amacı gerektirdiğinde başka bir açık lisans seçerim; geçerli olan her zaman o deponun LICENSE dosyasıdır (ChessRun: AGPL-3.0, LifeLine: MIT).
