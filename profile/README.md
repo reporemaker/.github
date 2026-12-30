@@ -36,5 +36,5 @@ I start from what I need myself and make what I am curious about. The finished a
 [About RE\*maker](https://github.com/reporemaker/.github/blob/main/profile/readmefull.md)<br>
 [Contributing](https://github.com/reporemaker/.github/blob/main/CONTRIBUTING.md#english)<br>
 [Security](https://github.com/reporemaker/.github/blob/main/SECURITY.md)<br>
-[Contact](https://remaker.ch/en/about/#contact)<br>
+[Contact](https://remaker.ch/en/about/#iletisim)<br>
 [remaker.ch](https://remaker.ch)
