@@ -22,13 +22,13 @@ I start from what I need myself and make what I am curious about. The finished a
 ### Logbook
 
 <!-- seyir:en -->
+- **2026-12-29** · RE*start · RE*start 1.3.1 is out: a home screen that stops answering after an unlock now recovers by itself; the coloured wallpaper no longer freezes it.
 - **2026-10-28** · RE*start · RE*start 1.3.0 is out: backups are now protected by a password (AES-256), and you choose what goes into them and what gets restored.
 - **2026-10-26** · RE*start · RE*start 1.2.0 is out: notes and to-dos on the home screen, one action per swipe direction, and a drawn circle, square or triangle starts an action.
 - **2026-10-25** · LifeLine · LifeLine 1.0.5 is out: it now reads the lock files of Android and Gradle projects, and a self-test with 21 checks keeps the fixes from breaking.
 - **2026-10-25** · RE*start · RE*start is out for Android with its new interface.
-- **2026-10-24** · LifeLine · LifeLine released: a Claude Code skill that maps everything a project depends on from the outside and keeps watching the code copied into it.
 
-[Full logbook →](https://remaker.ch/en/log/)
+[Logbook on remaker.ch →](https://remaker.ch/en/#defter)
 <!-- /seyir:en -->
 
 ---
